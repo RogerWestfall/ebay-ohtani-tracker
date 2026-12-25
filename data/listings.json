@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T15:28:31.517Z",
+  "fetchedAt": "2026-12-25T15:27:03.582Z",
   "cards": {
     "card_0": {
       "name": "2018 Bowman Chrome Shohei Ohtani Rookie PSA 10",
@@ -468,7 +468,7 @@
         },
         {
           "title": "2018 BOWMAN CHROME #1 SHOHEI OHTANI RC ROOKIE PSA 10",
-          "price": 4286.31,
+          "price": 4286.01,
           "shippingCost": 31.36,
           "shippingText": "paid",
           "dateSold": "Nov 19, 2026",
@@ -565,11 +565,39 @@
           "image": "https://i.ebayimg.com/images/g/vgwAAeSwQRBq8hcR/s-l140.jpg"
         }
       ],
-      "fetchedAt": "2026-12-23T15:25:09.420Z"
+      "fetchedAt": "2026-12-25T15:23:41.875Z"
     },
     "card_1": {
       "name": "2018 Topps Chrome Update Juan Soto PSA 10",
       "listings": [
+        {
+          "title": "2018 TOPPS CHROME UPDATE #HMT55 JUAN SOTO ROOKIE RC PSA 10",
+          "price": 75,
+          "shippingCost": 5.99,
+          "shippingText": "paid",
+          "dateSold": "Dec 24, 2026",
+          "listingType": "Best Offer Accepted",
+          "bids": null,
+          "condition": "New (Other)",
+          "seller": "psa",
+          "location": "United States",
+          "link": "https://www.ebay.com/itm/900184163487",
+          "image": "https://i.ebayimg.com/images/g/lF8AAeSw0QJrJ830/s-l500.jpg"
+        },
+        {
+          "title": "2018 Topps Chrome Update Juan Soto RC Update PSA 10 #HMT55 Nationals",
+          "price": 80,
+          "shippingCost": 7,
+          "shippingText": "paid",
+          "dateSold": "Dec 24, 2026",
+          "listingType": "Best Offer Accepted",
+          "bids": null,
+          "condition": "New (Other)",
+          "seller": "titletownsc",
+          "location": "United States",
+          "link": "https://www.ebay.com/itm/128256751287",
+          "image": "https://i.ebayimg.com/images/g/XHkAAeSwLbRrJBsa/s-l500.jpg"
+        },
         {
           "title": "2018 Topps Chrome Update - Juan Soto #HMT55 (RC) Psa 10",
           "price": 72.5,
@@ -582,7 +610,7 @@
           "seller": "rydogg66",
           "location": "United States",
           "link": "https://www.ebay.com/itm/128264721077",
-          "image": "https://i.ebayimg.com/images/g/KC8AAeSwhO1rKmba/s-l500.jpg"
+          "image": "https://i.ebayimg.com/images/g/KC8AAeSwhO1rKmba/s-l140.jpg"
         },
         {
           "title": "2018 Topps Chrome Update Juan Soto Rookie RC #HMT55 Nationals PSA 10 GEM MINT",
@@ -596,7 +624,7 @@
           "seller": "dcsports87",
           "location": "United States",
           "link": "https://www.ebay.com/itm/128256804073",
-          "image": "https://i.ebayimg.com/images/g/a10AAeSw0I1rJCHO/s-l500.jpg"
+          "image": "https://i.ebayimg.com/images/g/a10AAeSw0I1rJCHO/s-l140.jpg"
         },
         {
           "title": "2018 TOPPS CHROME UPDATE #HMT55 JUAN SOTO ROOKIE RC PSA 10",
@@ -657,8 +685,8 @@
         {
           "title": "2018 Topps Chrome Update #HMT55 Juan Soto Nationals RC Rookie PSA 10",
           "price": 60,
-          "shippingCost": null,
-          "shippingText": "unknown",
+          "shippingCost": 8,
+          "shippingText": "paid",
           "dateSold": "Dec 15, 2026",
           "listingType": "Auction",
           "bids": 13,
@@ -807,20 +835,6 @@
           "location": "United States",
           "link": "https://www.ebay.com/itm/128135328036",
           "image": "https://i.ebayimg.com/images/g/fG8AAeSwqaxqz5zi/s-l140.jpg"
-        },
-        {
-          "title": "2018 TOPPS CHROME UPDATE #HMT55 JUAN SOTO RC NATIONALS PSA 10",
-          "price": 74.99,
-          "shippingCost": 5.83,
-          "shippingText": "paid",
-          "dateSold": "Dec 7, 2026",
-          "listingType": "Best Offer Accepted",
-          "bids": null,
-          "condition": "Pre-Owned",
-          "seller": "fatherandsoncollectible",
-          "location": "United States",
-          "link": "https://www.ebay.com/itm/198811292936",
-          "image": "https://i.ebayimg.com/images/g/shIAAeSwS7RrALNI/s-l140.jpg"
         },
         {
           "title": "Juan Soto 2018 Topps Chrome Update #HMT55 Rookie RC PSA 10 Gem Mint Nationals",
@@ -1077,8 +1091,8 @@
         {
           "title": "42688289 Juan Soto 2018 Topps Chrome Update #HMT55 Rookie RC PSA 10",
           "price": 51.69,
-          "shippingCost": null,
-          "shippingText": "unknown",
+          "shippingCost": 6,
+          "shippingText": "paid",
           "dateSold": "Nov 19, 2026",
           "listingType": "Auction",
           "bids": 14,
@@ -1089,7 +1103,7 @@
           "image": "https://i.ebayimg.com/images/g/jCMAAeSwoWNq9l5a/s-l140.jpg"
         }
       ],
-      "fetchedAt": "2026-12-23T15:25:46.867Z"
+      "fetchedAt": "2026-12-25T15:24:17.053Z"
     },
     "card_2": {
       "name": "2024 Bowman Draft Chrome Konnor Griffin PSA 10",
@@ -1331,23 +1345,9 @@
           "location": "United States",
           "link": "https://www.ebay.com/itm/307289568421",
           "image": "https://i.ebayimg.com/images/g/yVgAAeSwzhFq~jXH/s-l140.jpg"
-        },
-        {
-          "title": "Bowman 2024 Bowman Draft Konnor Griffin 1st Bowman Chrome Rookie #BDC22 PSA 10",
-          "price": 198.5,
-          "shippingCost": 7.21,
-          "shippingText": "paid",
-          "dateSold": "Nov 28, 2026",
-          "listingType": "Auction",
-          "bids": 10,
-          "condition": "New (Other)",
-          "seller": "normam12",
-          "location": "United States",
-          "link": "https://www.ebay.com/itm/206718857543",
-          "image": "https://i.ebayimg.com/images/g/oRUAAeSw5cprAkcX/s-l140.jpg"
         }
       ],
-      "fetchedAt": "2026-12-23T15:26:19.033Z"
+      "fetchedAt": "2026-12-25T15:24:50.528Z"
     },
     "card_3": {
       "name": "2018 Topps Chrome Shohei Ohtani Pink Refractor Pitching PSA 10",
@@ -1491,27 +1491,55 @@
           "location": "United States",
           "link": "https://www.ebay.com/itm/206583626852",
           "image": "https://i.ebayimg.com/images/g/IQgAAeSwmdlqt90s/s-l140.jpg"
-        },
-        {
-          "title": "2018 Topps Chrome Shohei Ohtani Pitching Pink Refractor #150 PSA 10",
-          "price": 5500,
-          "shippingCost": 5.87,
-          "shippingText": "paid",
-          "dateSold": "Sep 25, 2026",
-          "listingType": "Auction",
-          "bids": 43,
-          "condition": "New (Other)",
-          "seller": "kelvinl1383",
-          "location": "United States",
-          "link": "https://www.ebay.com/itm/198651377910",
-          "image": "https://i.ebayimg.com/images/g/HRkAAeSwFXdqrcRa/s-l140.jpg"
         }
       ],
-      "fetchedAt": "2026-12-23T15:26:54.911Z"
+      "fetchedAt": "2026-12-25T15:25:23.991Z"
     },
     "card_4": {
       "name": "1989 Fleer Bill Ripken FF Error PSA 9",
       "listings": [
+        {
+          "title": "1989 Fleer FF Error Card Bill Ripken PSA 9 #616 Orioles C55",
+          "price": 201.5,
+          "shippingCost": 6,
+          "shippingText": "paid",
+          "dateSold": "Dec 24, 2026",
+          "listingType": "Auction",
+          "bids": 29,
+          "condition": "New (Other)",
+          "seller": "4eversportscards",
+          "location": "United States",
+          "link": "https://www.ebay.com/itm/960324176858",
+          "image": "https://i.ebayimg.com/images/g/HsEAAeSwPvVrJFbh/s-l500.jpg"
+        },
+        {
+          "title": "Fleer 1989 Bill Ripken FF Error (Bat Knob) #616 PSA 9 (OC) Orioles",
+          "price": 183,
+          "shippingCost": 6.7,
+          "shippingText": "paid",
+          "dateSold": "Dec 24, 2026",
+          "listingType": "Auction",
+          "bids": 20,
+          "condition": "New (Other)",
+          "seller": "19floyd79",
+          "location": "United States",
+          "link": "https://www.ebay.com/itm/880216592343",
+          "image": "https://i.ebayimg.com/images/g/GYIAAeSwePFrJJeT/s-l500.jpg"
+        },
+        {
+          "title": "1989 FLEER #616 BILL RIPKEN ORIOLES FF ERROR PSA 9",
+          "price": 204.5,
+          "shippingCost": 6.25,
+          "shippingText": "paid",
+          "dateSold": "Dec 23, 2026",
+          "listingType": "Auction",
+          "bids": 21,
+          "condition": "New (Other)",
+          "seller": "4_sharp_corners",
+          "location": "United States",
+          "link": "https://www.ebay.com/itm/366886971319",
+          "image": "https://i.ebayimg.com/images/g/NwUAAeSwKl9rIwpA/s-l140.jpg"
+        },
         {
           "title": "1989 BILL RIPKEN FLEER FF ERROR #616 PSA 9",
           "price": 235,
@@ -1524,7 +1552,7 @@
           "seller": "grandslamsports2014",
           "location": "United States",
           "link": "https://www.ebay.com/itm/147739240354",
-          "image": "https://i.ebayimg.com/images/g/n2YAAeSwg4trKcIp/s-l500.jpg"
+          "image": "https://i.ebayimg.com/images/g/n2YAAeSwg4trKcIp/s-l140.jpg"
         },
         {
           "title": "1989 Fleer Bill Ripken #616 FF Error - PSA 9",
@@ -2001,55 +2029,27 @@
           "location": "United States",
           "link": "https://www.ebay.com/itm/880139130966",
           "image": "https://i.ebayimg.com/images/g/~akAAeSwr9ZrASX~/s-l140.jpg"
-        },
-        {
-          "title": "1989 FLEER FF ERROR #616 BILL RIPKEN PSA 9",
-          "price": 206.5,
-          "shippingCost": 5.99,
-          "shippingText": "paid",
-          "dateSold": "Nov 22, 2026",
-          "listingType": "Auction",
-          "bids": 15,
-          "condition": "New (Other)",
-          "seller": "psa",
-          "location": "United States",
-          "link": "https://www.ebay.com/itm/307275085332",
-          "image": "https://i.ebayimg.com/images/g/9i0AAeSwAdJq8ltR/s-l140.jpg"
-        },
-        {
-          "title": "1989 Fleer Bill Ripken #616 FF Error PSA 9 MINT Orioles",
-          "price": 225.99,
-          "shippingCost": 8.52,
-          "shippingText": "paid",
-          "dateSold": "Nov 21, 2026",
-          "listingType": "Best Offer Accepted",
-          "bids": null,
-          "condition": "New (Other)",
-          "seller": "moneylinelv",
-          "location": "United States",
-          "link": "https://www.ebay.com/itm/960226324430",
-          "image": "https://i.ebayimg.com/images/g/TDIAAeSwQyJrAdip/s-l140.jpg"
-        },
-        {
-          "title": "1989 Fleer Bill Ripken #616 FF Error PSA 9 MINT Famous Bat Knob Variation",
-          "price": 224.5,
-          "shippingCost": 7.21,
-          "shippingText": "paid",
-          "dateSold": "Nov 18, 2026",
-          "listingType": "Auction",
-          "bids": 22,
-          "condition": "New (Other)",
-          "seller": "richierich32",
-          "location": "United States",
-          "link": "https://www.ebay.com/itm/336891300419",
-          "image": "https://i.ebayimg.com/images/g/aRkAAeSwMbpq8980/s-l140.jpg"
         }
       ],
-      "fetchedAt": "2026-12-23T15:27:27.294Z"
+      "fetchedAt": "2026-12-25T15:25:57.367Z"
     },
     "card_5": {
       "name": "2025 Bowman Chrome Prospects JJ Wetherholt PSA 10",
       "listings": [
+        {
+          "title": "2025 BOWMAN CHROME PROSPECTS #BCP22 JJ WETHERHOLT PSA 10",
+          "price": 52,
+          "shippingCost": 5.99,
+          "shippingText": "paid",
+          "dateSold": "Dec 24, 2026",
+          "listingType": "Auction",
+          "bids": 11,
+          "condition": "New (Other)",
+          "seller": "psa",
+          "location": "United States",
+          "link": "https://www.ebay.com/itm/900173949475",
+          "image": "https://i.ebayimg.com/images/g/9NUAAeSwYvhrIjfp/s-l500.jpg"
+        },
         {
           "title": "2025 BOWMAN CHROME PROSPECTS #BCP22 JJ WETHERHOLT PSA 10",
           "price": 46.06,
@@ -2062,7 +2062,7 @@
           "seller": "psa",
           "location": "United States",
           "link": "https://www.ebay.com/itm/900155855009",
-          "image": "https://i.ebayimg.com/images/g/GsgAAeSwqPprGDi4/s-l500.jpg"
+          "image": "https://i.ebayimg.com/images/g/GsgAAeSwqPprGDi4/s-l140.jpg"
         },
         {
           "title": "2025 BOWMAN CHROME PROSPECTS #BCP22 JJ WETHERHOLT PSA 10",
@@ -2301,23 +2301,9 @@
           "location": "United States",
           "link": "https://www.ebay.com/itm/900006938475",
           "image": "https://i.ebayimg.com/images/g/BRgAAeSwpIdqzDGW/s-l140.jpg"
-        },
-        {
-          "title": "2025 BOWMAN CHROME PROSPECTS #BCP22 JJ WETHERHOLT PSA 10",
-          "price": 75.76,
-          "shippingCost": 5.99,
-          "shippingText": "paid",
-          "dateSold": "Oct 2, 2026",
-          "listingType": "Auction",
-          "bids": 13,
-          "condition": "New (Other)",
-          "seller": "psa",
-          "location": "United States",
-          "link": "https://www.ebay.com/itm/298703831802",
-          "image": "https://i.ebayimg.com/images/g/50MAAeSwDONqtUhx/s-l140.jpg"
         }
       ],
-      "fetchedAt": "2026-12-23T15:27:59.702Z"
+      "fetchedAt": "2026-12-25T15:26:30.669Z"
     },
     "card_6": {
       "name": "2019 Topps Chrome Bundesliga Erling Haaland PSA 10",
@@ -2505,7 +2491,7 @@
           "image": "https://i.ebayimg.com/images/g/AekAAeSwZsZqsItD/s-l140.jpg"
         }
       ],
-      "fetchedAt": "2026-12-23T15:28:31.516Z"
+      "fetchedAt": "2026-12-25T15:27:03.582Z"
     }
   }
 }
